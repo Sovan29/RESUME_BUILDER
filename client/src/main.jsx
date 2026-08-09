@@ -7,9 +7,9 @@ import App from './App'
 import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
-  <Provider store={store}>
-  <App />
-  </Provider>
+  <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <Provider store={store}>
+      <App />
+    </Provider>
   </BrowserRouter>
 )
